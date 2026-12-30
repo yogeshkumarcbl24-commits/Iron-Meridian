@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Iron Meridian</title>
+<meta name="claude:search" content="A playable 3D fighter jet combat game in the browser. Take off from an airbase, dogfight AI jets, fire missiles and cannon, dodge with flares, strike convoys and an enemy base, and land. Four campaign missions plus free flight over a 24 km battlefield with mountains, desert, river and city. Flight simulator, air combat, military action game.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&display=swap"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script></head><body>
+<canvas id="view" aria-label="Game view"></canvas><canvas id="hud" aria-hidden="true"></canvas>
+<div id="load"><h1>Iron Meridian</h1><p id="msg" role="status">Loading Three.js</p><div class="bar"><i id="ld"></i></div></div>
+<div id="touch"><div id="thr"><i id="thn"></i><span>Power</span></div><div id="stick"><i></i></div><div class="tb"><button data-k="KeyT">Target</button><button data-k="KeyQ">Weapon</button><button data-k="KeyC">Flares</button><button data-h="brake">Brake</button><button data-h="gun" class="hot">Gun</button><button data-k="KeyF" class="hot">Missile</button></div><div class="tt"><button data-k="KeyG">Gear</button><button data-k="KeyV">View</button><button data-k="KeyK">Auto</button><button data-k="KeyP">Pause</button></div></div>
+<span id="fps"></span><main id="scr" hidden></main>
+<script type="module" src="src/main.js" onerror="document.getElementById('msg').textContent='A game file or library could not be loaded. Check the connection and reload.'"></script></body></html>
